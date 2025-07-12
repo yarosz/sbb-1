@@ -11,12 +11,13 @@ export default function Home() {
       <section className="relative h-screen flex items-center justify-center">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/coffee-beans.png"
-            alt="Roasted coffee beans"
+            src="/the-ritual-of-the-pour.png"
+            alt="The ritual of the pour - artisanal coffee brewing"
             fill
             className="object-cover brightness-[0.85]"
             priority
           />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/40" />
         </div>
         <div className="container relative z-10 text-center px-4 md:px-6">
           <h1 className="text-4xl md:text-6xl font-serif font-light text-cream mb-4">Time Well Roasted.</h1>

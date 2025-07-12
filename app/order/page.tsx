@@ -7,14 +7,14 @@ export default function OrderPage() {
       name: "Light Roast",
       description: "Bright and vibrant with floral notes and citrus acidity. Sourced from Ethiopian highlands.",
       price: 18,
-      image: "/images/light-roast.png",
+      image: "/placeholder.svg",
     },
     {
       id: 2,
       name: "Medium Roast",
       description: "Balanced and smooth with notes of chocolate, caramel and a hint of nuttiness. Colombian beans.",
       price: 18,
-      image: "/images/medium-roast.png",
+      image: "/placeholder.svg",
     },
     {
       id: 3,
@@ -22,19 +22,19 @@ export default function OrderPage() {
       description:
         "Bold and rich with deep chocolate notes and a smoky finish. A blend of Indonesian and Brazilian beans.",
       price: 18,
-      image: "/images/dark-roast.png",
+      image: "/placeholder.svg",
     },
     {
       id: 4,
       name: "Espresso Blend",
       description: "Crafted specifically for espresso with notes of dark chocolate, caramel, and a syrupy body.",
       price: 20,
-      image: "/images/espresso-blend.png",
+      image: "/placeholder.svg",
     },
   ]
 
   return (
-    <main className="flex flex-col min-h-screen py-12">
+    <main className="flex flex-col min-h-screen py-12 pt-24">
       <div className="container px-4 md:px-6">
         <h1 className="text-3xl font-serif text-charcoal mb-2">Our Roasts</h1>
         <p className="text-brown-dark mb-10 max-w-2xl">
