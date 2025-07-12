@@ -1,4 +1,5 @@
 /** @type {import('next').NextConfig} */
+// Auto-deployment test
 const nextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
